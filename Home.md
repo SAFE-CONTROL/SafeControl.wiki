@@ -1,1 +1,1 @@
-![](https://github.com/SAFE-CONTROL/SafeControl/blob/master/wiki/01creation%20a%20partit%20de%20git.png){:height="36px" width="36px"}
+![fullwidth](https://github.com/SAFE-CONTROL/SafeControl/blob/master/wiki/01creation%20a%20partit%20de%20git.png)
